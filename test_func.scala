@@ -141,7 +141,7 @@ val PropertyDamagePath = firstExisting(rootDF, Seq("DamagedProperties.PropertyDa
 
 
 
-val CrashIdentification = TableSpec(explodes = Seq.empty, cols = Seq(
+val CrashIdentification_init = TableSpec(explodes = Seq.empty, cols = Seq(
 ColSpec("Crash_Id",   "CrashIdentification.CrashID"),
 ColSpec("CrashID",    "CrashIdentification.CrashID"),
 ColSpec("CaseID",     "CrashIdentification.CaseID"),
@@ -153,3 +153,10 @@ ColSpec("AlcoholRelatedFlag",  "CrashIdentification.AlcoholRelatedFlag._ID"),
 ColSpec("DrugRelatedFlag", "CrashIdentification.DrugRelatedFlag._ID")
 ))
 
+val CrashIdentification = CrashIdentification_init.withColumn(
+  "CrashTime",
+  to_timestamp(
+    concat_ws(" ", col("CrashDate"), col("CrashTime")),
+    "yyyy-MM-dd HH:mm:ss"
+  )
+)
