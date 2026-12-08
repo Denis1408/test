@@ -160,3 +160,11 @@ val CrashIdentification = CrashIdentification_init.withColumn(
     "yyyy-MM-dd HH:mm:ss"
   )
 )
+
+val updatedTables = tables.updated(
+  "CrashIdentification",
+  tables("CrashIdentification").withColumn(
+    "CrashTime",
+    concat(col("CrashDate"), lit(" "), col("CrashTime"))
+  )
+)
