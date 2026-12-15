@@ -1,0 +1,208 @@
+{
+  "General": {
+    "CrashDocumentNumber": 261561001,
+    "CrashLocalCaseNumber": "06052026002",
+    "CrashDate": "2026-06-05T09:11:00",
+    "CrashNarrative": "Crash on I-295 left side of the road",
+    "CrashNumberOfVehicles": 1,
+    "CrashRevisionNumber": 0,
+    "CrashRevisedReport": 0,
+    "CrashRevisedReportSpecified": 1,
+    "FirstHarmfulEvent": 1,
+    "LocationOfFirstHarmfulEvent": 1,
+    "PrimaryCrashType": 2,
+    "WorkZoneType": 1,
+    "TrafficControlType": 2,
+    "RoadwaySurfaceCondition": 2,
+    "RelationToRoadway": 1,
+    "TypeOfCollision": 6,
+    "RoadwaySurfaceType": 1,
+    "RoadwayDefects": 2,
+    "LightConditions": 2,
+    "RoadwayDescription": 1,
+    "WorkZoneLocation": 1,
+    "WeatherCondition": 2,
+    "RoadwayAlignment": 1,
+    "WorkZoneWorkersPresent": 1,
+    "SchoolZone": 1,
+    "IntersectionType": 1,
+    "TrafficControlMechanicalDevice": 6,
+    "WorkZoneRelated": 1,
+    "Officer": {
+      "OfficerAgency": "Manassas City Police Dept.",
+      "OfficerReportFileDate": "2026-06-05"
+    },
+    "Location": {
+      "CrashCityOfTownOf": 1,
+      "CrashCityOrTown": "Buena Vista",
+      "CrashLandmarksAtScene": "",
+      "CrashRouteOrStreet": "2300 WEST BROAD STREET",
+      "CrashRailroadCrossingID": "",
+      "CrashSecondaryLocation": "123 MAIN STREET",
+      "CrashGPSLatitude": 3.752236900000000e+001,
+      "CrashGPSLongitude": -7.744137200000000e+001,
+      "CrashAtIntersectionWith": true,
+      "CrashAtIntersectionWithSpecified": 1
+    },
+    "CommercialData": {
+      "TruckWeighingGreaterThan10000Pounds": 0,
+      "VehicleSeating9orMorePersons": 1,
+      "VehicleWithHAZMATPlacard": 0,
+      "TruckWeighingGreaterThan10000PoundsSpecified": 1,
+      "VehicleSeating9orMorePersonsSpecified": 1,
+      "VehicleWithHAZMATPlacardSpecified": 1
+    }
+  },
+  "Vehicles": [
+    {
+      "VehicleNumber": 1,
+      "VehicleYear": 1990,
+      "VehicleMake": "KW",
+      "VehicleModel": "Volvo",
+      "VehicleDisabled": false,
+      "CommercialMotorVehicle": true,
+      "VehicleTowed": false,
+      "VehiclePlateNumber": "CYJ407",
+      "VehicleState": "VA",
+      "VehicleVIN": "1XKBA581LJ5511114",
+      "VehicleOversize": false,
+      "VehicleCargoSpill": false,
+      "VehicleOverride": false,
+      "VehicleUnderride": false,
+      "VehicleInsuranceCompany": "TravelersJ",
+      "VehicleApproximateRepairCost": 0.00,
+      "OwnerSameAsDriver": true,
+      "VehicleSpeedBeforeCrash": 90,
+      "VehicleSpeedLimit": 70,
+      "VehicleMaximumSafeSpeed": 70,
+      "SkiddingOrTireMark": 2,
+      "VehicleDamage": 3,
+      "TruckCover": 1,
+      "VehicleCondition": 2,
+      "VehicleBodyType": 20,
+      "VehicleManeuver": 2,
+      "SpecialFunctionMotorVehicle": 6,
+      "EMVInService": 2,
+      "PassengersAgedUnder8": 1,
+      "PassengersAged8To17": 0,
+      "PassengersAged18To21": 0,
+      "PassengersAgedOver21": 0,
+      "CrashEvents": {
+        "FirstEvent": 1,
+        "SecondEvent": 2,
+        "ThirdEvent": 3,
+        "FourthEvent": 4,
+        "MostHarmfulEvent": 1
+      },
+      "ImpactAreas": {
+        "InitialImpact": 1,
+        "ImpactAreaTypes": [
+          {
+            "ImpactAreaType": 1
+          }
+        ],
+        "DirectionOfTravel": 1
+      },
+      "CommercialVehicleData": {
+        "CommercialVehicleConfiguration": 9,
+        "CargoBodyType": 8,
+        "GrossVehicleWeight": 1,
+        "CommercialOrNonCommercial": 1,
+        "HazardousMaterialsPlacard": 0,
+        "HAZMATCargoPresent": 0,
+        "HAZMATCargoReleased": 0,
+        "HAZMATPlacardCode": "    ",
+        "HAZMATPlacardName": "",
+        "HAZMATClass": 0,
+        "CarrierUSDOTNumber": "21800"
+      },
+      "Owner": {
+        "OwnerLastName": "***PII***",
+        "OwnerFirstName": "***PII***",
+        "OwnerMiddleName": "***PII***",
+        "OwnerAddress": "***PII***",
+        "OwnerCity": "HIGHLAND SPRINGS",
+        "OwnerState": "VA",
+        "OwnerZIP": "230752629"
+      },
+      "Driver": {
+        "DriverLastName": "***PII***",
+        "DriverFirstName": "***PII***",
+        "DriverMiddleName": "***PII***",
+        "DriverAddress": "***PII***",
+        "DriverCity": "HIGHLAND SPRINGS",
+        "DriverState": "VA",
+        "DriverZIP": "230752629",
+        "DriverBirthDate": "1900-01-01T00:00:00",
+        "DriverDeathDate": "1900-01-01T00:00:00",
+        "DriverAirbag": 2,
+        "DriverInjuryType": 2,
+        "DriverGender": 1,
+        "DriverSafetyEquipmentUsed": 2,
+        "DriverEjectedFromVehicle": 2,
+        "DriverEMSTransport": 1,
+        "DriverFledScene": false,
+        "DriverLicense": true,
+        "DriverLicenseState": "VA",
+        "CommercialDriverLicense": false,
+        "DriverDrinking": 3,
+        "DriverDrugUse": 2,
+        "DriverMethodOfAlcoholDetermination": 2,
+        "ConditionOfDriver": 2,
+        "DriverVisionObscured": 3,
+        "DriversAction": 2,
+        "TypeOfDriverDistractions": 3,
+        "SummonsIssuedAsAResultOfCrash": 2,
+        "OffensesChargedToDriver": "",
+        "AlcoholContentLevel": 1.100000000000000e+001,
+        "LicenseClasses": [
+          {
+            "value": "1"
+          }
+        ],
+        "CommercialEndorsements": [
+          {
+            "value": "1"
+          }
+        ]
+      },
+      "Passengers": [
+        {
+          "PassengerId": 5425740,
+          "PassengerPosition": 2,
+          "PassengerInjuryType": 2,
+          "PassengerLastName": "***PII***",
+          "PassengerFirstName": "***PII***",
+          "PassengerMiddleName": "***PII***",
+          "PassengerAddress": "***PII***",
+          "PassengerBirthDate": "1900-01-01T00:00:00",
+          "PassengerDeathDate": "1900-01-01T00:00:00",
+          "PassengerGender": 1,
+          "PassengerEMSTransport": 1,
+          "PassengerAirbag": 2,
+          "PassengerSafetyEquipmentUsed": 3,
+          "PassengerEjectedFromVehicle": 1
+        }
+      ]
+    }
+  ],
+  "Pedestrians": [
+    {
+      "PedestrianNumber": 1,
+      "PedestrianLastName": "***PII***",
+      "PedestrianFirstName": "***PII***",
+      "PedestrianMiddleName": "***PII***",
+      "PedestrianBirthDate": "1900-01-01T00:00:00",
+      "PedestrianDeathDate": "1900-01-01T00:00:00",
+      "PedestrianInjuryType": 2,
+      "PedestrianGender": 1,
+      "PedestrianEMSTransport": 1,
+      "PedestrianDrinking": 3,
+      "PedestrianDrugUse": 2,
+      "PedestrianActions": 2,
+      "PedestrianWearReflectiveClothing": 1,
+      "PedestrianMethodOfAlcoholDetermination": 2,
+      "AlcoholContentLevel": 1.300000000000000e+001
+    }
+  ]
+}
