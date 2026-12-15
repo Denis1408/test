@@ -104,8 +104,9 @@ val crashevents_df_init = expandStruct(
 ).withColumn("ArchDateTime", current_timestamp())
 
 // 7. ImpactAreas
-val impactareas_df_init1 = expandStruct(
-  vehicles_df_init1, "ImpactAreas", Seq("Crash_ID", "Vehicles_Id")
+val impactareas_df_init1 = renumberIds(
+  expandStruct(vehicles_df_init1, "ImpactAreas", Seq("Crash_ID", "Vehicles_Id")),
+  "ImpactAreas_Id", "Vehicles_Id"
 )
 val impactareas_df_init = impactareas_df_init1.drop("ImpactAreaTypes")
   .withColumn("ArchDateTime", current_timestamp())
@@ -113,7 +114,7 @@ val impactareas_df_init = impactareas_df_init1.drop("ImpactAreaTypes")
 // 8. ImpactAreaTypes
 val impactareatypes_df_init = renumberIds(
   expandArray(impactareas_df_init1, "ImpactAreaTypes",
-    Seq("Crash_ID", "Vehicles_Id"), "ImpactAreaTypes_Id"),
+    Seq("Crash_ID", "Vehicles_Id", "ImpactAreas_Id"), "ImpactAreaTypes_Id"),
   "ImpactAreaTypes_Id", "Vehicles_Id", "ImpactAreaTypes_Id"
 ).withColumn("ArchDateTime", current_timestamp())
 
@@ -128,8 +129,9 @@ val owner_df_init = expandStruct(
 ).withColumn("ArchDateTime", current_timestamp())
 
 // 11. Driver
-val driver_df_init1 = expandStruct(
-  vehicles_df_init1, "Driver", Seq("Crash_ID", "Vehicles_Id")
+val driver_df_init1 = renumberIds(
+  expandStruct(vehicles_df_init1, "Driver", Seq("Crash_ID", "Vehicles_Id")),
+  "Driver_Id", "Vehicles_Id"
 )
 val driver_df_init = driver_df_init1.drop("LicenseClasses", "CommercialEndorsements")
   .withColumn("ArchDateTime", current_timestamp())
@@ -137,14 +139,14 @@ val driver_df_init = driver_df_init1.drop("LicenseClasses", "CommercialEndorseme
 // 12. LicenseClasses
 val licenseclasses_df_init = renumberIds(
   expandArray(driver_df_init1, "LicenseClasses",
-    Seq("Crash_ID", "Vehicles_Id"), "LicenseClasses_Id"),
+    Seq("Crash_ID", "Vehicles_Id", "Driver_Id"), "LicenseClasses_Id"),
   "LicenseClasses_Id", "Vehicles_Id", "LicenseClasses_Id"
 ).withColumn("ArchDateTime", current_timestamp())
 
 // 13. CommercialEndorsements
 val commercialendorsements_df_init = renumberIds(
   expandArray(driver_df_init1, "CommercialEndorsements",
-    Seq("Crash_ID", "Vehicles_Id"), "CommercialEndorsements_Id"),
+    Seq("Crash_ID", "Vehicles_Id", "Driver_Id"), "CommercialEndorsements_Id"),
   "CommercialEndorsements_Id", "Vehicles_Id", "CommercialEndorsements_Id"
 ).withColumn("ArchDateTime", current_timestamp())
 
